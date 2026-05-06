@@ -61,9 +61,9 @@ function requireAuthAPI(req, res, next) {
     next(); // allow request to continue
 }
 
-const eventRoutes = require("./routes/events");
-const friendRoutes = require("./routes/friends");
-const messageRoutes = require("./routes/messages");
+const eventRoutes = require("./server/routes/events");
+const friendRoutes = require("./server/routes/friends");
+const messageRoutes = require("./server/routes/messages");
 
 app.use("/api/events", eventRoutes(db));
 app.use("/api/friends", friendRoutes(db));
